@@ -151,8 +151,8 @@ Lưu ý: MongoDB phải được khởi động trước khi chạy Backend.
 - Không đưa `node_modules` và `.env` lên GitHub.
 
 ## 7. Tác giả
-- Họ và tên: Huỳnh Thị Thanh Trúc
-- MSV: 1822040010
+- Họ và tên: Vũ Nguyễn Hồng Ân
+- MSV: 1822040117
 - Trường: Đại học công nghệ đồng nai
 - Công nghệ: MongoDB, Express.js, React.js, Node.js
 ## 8. Tài khoản admin, teacher, student
